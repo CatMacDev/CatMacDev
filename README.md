@@ -15,10 +15,6 @@
 <p align="center">
   <a href="https://github.com/CatMacDev">
     <img src="https://github-stats-extended.vercel.app/api?username=CatMacDev&rank_icon=github&custom_title=s%E1%B4%8F%CA%99%CA%80%E1%B4%87%20%E1%B4%8D%C9%AA%20%E1%B4%98%E1%B4%87%CA%80%EA%9C%B0%C9%AA%CA%9F%20%E1%B4%85%E1%B4%87%20%C9%A2%C9%AA%E1%B4%9B%CA%9C%E1%B4%9C%CA%99&include_all_commits=true&theme=catppuccin_latte" alt="GitHub Stats" /> 
-  </a>
-  <a href="https://github.com/CatMacDev">
-    <img src="https://github-stats-extended.vercel.app/api/top-langs?username=CatMacDev&langs_count=6&theme=catppuccin_latte" alt="Top Languages" />
-  </a>
 </p>
 
 ---
