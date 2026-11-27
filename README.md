@@ -49,5 +49,19 @@
 </p>
 
 ---
-<h2 align="center"> ► 𝑴𝒊𝒔 𝒕𝒓𝒂𝒃𝒂𝒋𝒐𝒔 ◄ </h2>
+
+<h2 align="center"> ► 𝑷𝒓𝒐𝒚𝒆𝒄𝒕𝒐𝒔 𝑫𝒆𝒔𝒕𝒂𝒄𝒂𝒅𝒐𝒔 ◄ </h2>
+
+<p align="left">
+  <a href="https://github.com/cord0990/FocalWare">
+    <img src="https://github-stats-extended.vercel.app/api/pin/?username=cord0990&repo=FocalWare&theme=catppuccin_latte" alt="Proyecto 1" />
+  </a>
+  <a href="https://github.com/cord0990/Flappy-Bord">
+    <img src="https://github-stats-extended.vercel.app/api/pin/?username=cord0990&repo=Flappy-Bord&theme=catppuccin_latte" alt="Proyecto 2" />
+  </a>
+   <a href="https://github.com/cord0990/Fantasilandia2.0">
+    <img src="https://github-stats-extended.vercel.app/api/pin/?username=cord0990&repo=Fantasilandia2.0&theme=catppuccin_latte" alt="Proyecto 3" />
+  </a>
+</p>
+
 
