@@ -61,3 +61,17 @@
 </p>
 
 
+---
+
+<h2 align="center"> ► 𝑪𝒐𝒏𝒕𝒂𝒄𝒕𝒐 ◄ </h2>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/catmacdev/">
+    <img src="https://img.shields.io/badge/LinkedIn-1e66f5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:macarena.catalan.castro.23@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-d20f39?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
+  </a>
+</p>
+
+
