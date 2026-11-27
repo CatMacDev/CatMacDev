@@ -1,16 +1,53 @@
-## Hi there 👋
+<img width="100%" alt="Header windows" src="https://github.com/user-attachments/assets/ba8dfd00-06bd-4cf3-b6d0-3864452df33a" />
+<br>
 
-<!--
-**CatMacDev/CatMacDev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# ʜᴏʟᴀ, ʙɪᴇɴᴠᴇɴɪᴅᴏ/ᴀ ᴀ ᴍɪ ᴘᴇʀꜰɪʟ ✧(ꈍᴗꈍ)✧ 
 
-Here are some ideas to get you started:
+> ➜ Estudiante de Ingeniería Informática en la Pontificia Universidad Católica de Valparaíso. <br>
+> ➜ Me motiva poder aprender algo nuevo cada día. <br>
+> ➜ Miku ✦ <br>
+> <img width="75" height="54" alt="BannerPng" src="https://github.com/user-attachments/assets/196a814f-240a-4895-8ddc-6db747c85fd5" />
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+<h2 align="center"> ► 𝑴𝒊𝒔 𝑬𝒔𝒕𝒂𝒅𝒊́𝒔𝒕𝒊𝒄𝒂𝒔 𝒅𝒆 𝑮𝒊𝒕𝑯𝒖𝒃 ◄ </h2>
+
+<p align="center">
+  <a href="https://github.com/CatMacDev">
+    <img src="https://github-stats-extended.vercel.app/api?username=CatMacDev&rank_icon=github&custom_title=s%E1%B4%8F%CA%99%CA%80%E1%B4%87%20%E1%B4%8D%C9%AA%20%E1%B4%98%E1%B4%87%CA%80%EA%9C%B0%C9%AA%CA%9F%20%E1%B4%85%E1%B4%87%20%C9%A2%C9%AA%E1%B4%9B%CA%9C%E1%B4%9C%CA%99&include_all_commits=true&theme=catppuccin_latte" alt="GitHub Stats" /> 
+  </a>
+  <a href="https://github.com/CatMacDev">
+    <img src="https://github-stats-extended.vercel.app/api/top-langs?username=CatMacDev&langs_count=6&theme=catppuccin_latte" alt="Top Languages" />
+  </a>
+</p>
+
+---
+
+<h2 align="center"> ► 𝑪𝒐𝒏𝒐𝒄𝒊𝒎𝒊𝒆𝒏𝒕𝒐𝒔 ◄ </h2>
+
+<p align="center">
+  ✦ 𝐋𝐞𝐧𝐠𝐮𝐚𝐣𝐞𝐬 𝐝𝐞 𝐩𝐫𝐨𝐠𝐫𝐚𝐦𝐚𝐜𝐢𝐨́𝐧 ✦ 
+  <br><br>
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=c,js,ts,py,java" alt="Lenguajes de programación" />
+  </a>
+  <br><br>
+  ✦ 𝐃𝐞𝐬𝐚𝐫𝐫𝐨𝐥𝐥𝐨 𝐖𝐞𝐛 ✦
+  <br><br>
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=html,css,react,vite" alt="Desarrollo Web" />
+  </a>
+  <br><br>
+  ✦ 𝐇𝐞𝐫𝐫𝐚𝐦𝐢𝐞𝐧𝐭𝐚𝐬 ✦
+  <br><br>
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=docker,postman,sklearn,figma" alt="Herramientas" />
+  </a>
+  <br><br>
+  ... <br>
+  <img width="100" height="100" alt="miku_icon-removebg" src="https://github.com/user-attachments/assets/595e9bd9-960d-4a8a-9740-72be1ccae42d" />
+</p>
+
+---
+<h2 align="center"> ► 𝑴𝒊𝒔 𝒕𝒓𝒂𝒃𝒂𝒋𝒐𝒔 ◄ </h2>
+
